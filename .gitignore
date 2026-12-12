@@ -1,0 +1,13 @@
+target/
+allure-results/
+allure-report/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+test-output/
+videos/
+traces/
+screenshots/
+.env
