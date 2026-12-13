@@ -84,3 +84,4 @@ View a trace with: `npx playwright show-trace target/traces/<file>.zip`
 
 ## CI
 `.github/workflows/ui-tests.yml` runs the suite on ubuntu, windows, and macos runners. For Jenkins or TeamCity, use the same Maven commands in a pipeline step.
+# playwright-ts-framework
